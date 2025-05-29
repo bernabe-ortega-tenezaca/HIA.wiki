@@ -23,9 +23,9 @@ Nota: El EDA inicial se realizó sobre el DataFrame `df` (datos del SQL).
 - **Distribución por Tipo de Energía**: Gráfico de barras mostrando la frecuencia de los diferentes tipos de energía (`energy_type`) en `df`. Permite ver qué tipos de energía son más comunes en esa porción del dataset.
   ![Distribución Tipo](https://github.com/bernabe-ortega-tenezaca/databases/blob/main/distribucionTipo.png?raw=true)
 - **Tendencia de Inversiones en Energía Renovable por Año**: Gráfico de líneas mostrando la suma total de `investments_(usd)` a lo largo de los años (`year`) en `df`. Útil para identificar patrones de inversión.
-![Distribución Tipo](https://github.com/bernabe-ortega-tenezaca/databases/blob/main/distribucionTipo.png?raw=true)
+![Tendencias](https://github.com/bernabe-ortega-tenezaca/databases/blob/main/tendencias.png?raw=true)
 - **Producción Total de Energía Renovable por País**: Gráfico de barras mostrando la `production_(gwh)` total por `country` en `df`. Ayuda a identificar los países líderes en producción dentro de ese subconjunto de datos.
- ![Tendencias](https://github.com/bernabe-ortega-tenezaca/databases/blob/main/tendencias.png?raw=true)
+ ![Tendencias](![image](https://github.com/bernabe-ortega-tenezaca/databases/blob/main/totaltendencia.png?raw=true))
 ### 4.4. Desarrollo del Modelo de Machine Learning (Predicción de Producción Solar en Brasil)
 **Preparación de Características**:
 - Estandarización de las características (`X_scaled`) usando `StandardScaler`.
