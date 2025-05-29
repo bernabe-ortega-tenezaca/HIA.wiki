@@ -7,7 +7,7 @@ Descripción de las herramientas clave y su propósito en el proyecto.
 - **Matplotlib & Seaborn**: Librerías para la visualización de datos. Usadas para generar gráficos exploratorios y de evaluación del modelo.
 - **Scikit-learn**: Librería de Machine Learning.
     - **StandardScaler**: Para la estandarización de características numéricas.
-    - **PCA (Principal Component Analysis)**: Para la reducción de dimensionalidad.
+    - **PCA (Principal Component Analysis)**: Para la reducción de dimensionalidad.
     - **train_test_split**: Para dividir los datos en conjuntos de entrenamiento y prueba.
     - **GradientBoostingRegressor**: Algoritmo de ensamble basado en árboles de decisión utilizado para la regresión.
     - **mean_squared_error, r2_score**: Métricas para evaluar el rendimiento del modelo de regresión.
