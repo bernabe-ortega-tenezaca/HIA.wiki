@@ -1,9 +1,6 @@
 <h1 align=center> Análisis de Energía Renovable y Predicción de Producción Solar </h1>
-
-![logo](https://github.com/bernabe-ortega-tenezaca/databases/blob/main/energias.png?raw=true)
-
 <div align="center">
-
+![logo](https://github.com/bernabe-ortega-tenezaca/databases/blob/main/energias.png?raw=true)
 
 <p align="left">
   <a href="https://angular.io" target="_blank" rel="noreferrer">
