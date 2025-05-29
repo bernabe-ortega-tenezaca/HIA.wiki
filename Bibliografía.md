@@ -1,5 +1,5 @@
 ## 6. Bibliografía
-- Documentación de Pandas
+- pandas - Python Data Analysis Library. (2024). Pydata.org. https://pandas.pydata.org/. Documentación de Pandas 
 - Documentación de Scikit-learn
 - Documentación de Matplotlib
 - Documentación de Seaborn
