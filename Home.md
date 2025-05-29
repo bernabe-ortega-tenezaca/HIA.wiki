@@ -3,7 +3,7 @@
 
 ![logo](https://github.com/bernabe-ortega-tenezaca/databases/blob/main/energias.png?raw=true) 
 
-</div>
+
 
 <table style="margin: auto; border-collapse: collapse;">
     <tr>
@@ -39,3 +39,4 @@
         </td>
     </tr>
 </table>
+</div>
