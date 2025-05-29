@@ -11,8 +11,8 @@
 - Combinación de `df` y `df_csv` en un DataFrame único (`df_combined`).
 - Estandarización de los nombres de las columnas de `df_combined` (minúsculas, reemplazo de espacios por guiones bajos).
 - Para el subconjunto `df_brasil_solar` (usado en el modelo):
-  - Selección de características (`X`) y variable objetivo (`y: production_(gwh)`).
-  - Imputación de valores nulos en las características `X` utilizando la mediana de cada columna.
+ - Selección de características (`X`) y variable objetivo (`y: production_(gwh)`).
+ - Imputación de valores nulos en las características `X` utilizando la mediana de cada columna.
 
 ### 4.3. Análisis Exploratorio de Datos (EDA)
 Nota: El EDA inicial se realizó sobre el DataFrame `df` (datos del SQL).
