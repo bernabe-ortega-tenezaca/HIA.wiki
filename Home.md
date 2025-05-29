@@ -6,7 +6,7 @@ Objetivo principal: Analizar datos sobre energía renovable a nivel global y des
 
 Motivación: Comprender las tendencias en energías renovables, explorar la viabilidad de predecir la producción basándose en diversos factores y proporcionar una interfaz para interactuar con el modelo.
 
-Repositorio de GitHub: [Enlace a tu repositorio]
+Repositorio de GitHub: https://github.com/bernabe-ortega-tenezaca/HIA
 
 2. Marco Teórico de las Tecnologías/Librerías Usadas
 Descripción de las herramientas clave y su propósito en el proyecto.
