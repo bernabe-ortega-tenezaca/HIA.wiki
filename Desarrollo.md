@@ -11,8 +11,8 @@
 - Combinación de `df` y `df_csv` en un DataFrame único (`df_combined`).
 - Estandarización de los nombres de las columnas de `df_combined` (minúsculas, reemplazo de espacios por guiones bajos).
 - Para el subconjunto `df_brasil_solar` (usado en el modelo):
--- Selección de características (`X`) y variable objetivo (`y: production_(gwh)`).
--- Imputación de valores nulos en las características `X` utilizando la mediana de cada columna.
+    - Selección de características (`X`) y variable objetivo (`y: production_(gwh)`).
+    - Imputación de valores nulos en las características `X` utilizando la mediana de cada columna.
 
 ### 4.3. Análisis Exploratorio de Datos (EDA)
 Nota: El EDA inicial se realizó sobre el DataFrame `df` (datos del SQL).
@@ -21,7 +21,7 @@ Nota: El EDA inicial se realizó sobre el DataFrame `df` (datos del SQL).
 
 #### 4.3.1. Visualizaciones Generadas:
 - **Distribución por Tipo de Energía**: Gráfico de barras mostrando la frecuencia de los diferentes tipos de energía (`energy_type`) en `df`. Permite ver qué tipos de energía son más comunes en esa porción del dataset.
-  - [Imagen de la Distribución por Tipo de Energía] (Inserta la imagen o un enlace a ella aquí en tu wiki)
+  ![Distribución Tipo](https://github.com/bernabe-ortega-tenezaca/databases/blob/main/distribucionTipo.png?raw=true)
 - **Tendencia de Inversiones en Energía Renovable por Año**: Gráfico de líneas mostrando la suma total de `investments_(usd)` a lo largo de los años (`year`) en `df`. Útil para identificar patrones de inversión.
 ![Distribución Tipo](https://github.com/bernabe-ortega-tenezaca/databases/blob/main/distribucionTipo.png?raw=true)
 - **Producción Total de Energía Renovable por País**: Gráfico de barras mostrando la `production_(gwh)` total por `country` en `df`. Ayuda a identificar los países líderes en producción dentro de ese subconjunto de datos.
@@ -39,11 +39,10 @@ Nota: El EDA inicial se realizó sobre el DataFrame `df` (datos del SQL).
 **Evaluación del Modelo**:
 - Predicciones (`y_pred`) realizadas sobre el conjunto de prueba (`X_test`).
 - Cálculo de métricas:
-  - **Error Cuadrático Medio (MSE)**: [Valor del MSE, ej: 454538886.85] (Reemplaza con tu valor)
-  - **Coeficiente de Determinación (R²)**: [Valor del R², ej: -0.611] (Reemplaza con tu valor)
-  - **Análisis del R²**: Un R² negativo indica que el modelo tiene un rendimiento inferior a un modelo que simplemente predice la media de la variable objetivo. Esto sugiere que el modelo actual no captura adecuadamente la variabilidad de la producción solar en Brasil con las características y preprocesamiento utilizados.
+    - **Error Cuadrático Medio (MSE)**: [Valor del MSE, ej: 454538886.85] (Reemplaza con tu valor)
+    - **Coeficiente de Determinación (R²)**: [Valor del R², ej: -0.611] (Reemplaza con tu valor)
+    - **Análisis del R²**: Un R² negativo indica que el modelo tiene un rendimiento inferior a un modelo que simplemente predice la media de la variable objetivo. Esto sugiere que el modelo actual no captura adecuadamente la variabilidad de la producción solar en Brasil con las características y preprocesamiento utilizados.
 - **Importancia de Componentes PCA**: Visualización de la proporción de varianza explicada por cada componente principal para entender su contribución.
-
 
 ### 4.5. Persistencia del Modelo
 El modelo entrenado (`GradientBoostingRegressor`), el objeto `StandardScaler` y el objeto `PCA` fueron guardados en archivos `.pkl` utilizando `joblib` en la carpeta `model/`.
