@@ -75,7 +75,7 @@ Nota: El EDA inicial se realizó sobre el DataFrame `df` (datos del SQL).
 - **Distribución por Tipo de Energía**: Gráfico de barras mostrando la frecuencia de los diferentes tipos de energía (`energy_type`) en `df`. Permite ver qué tipos de energía son más comunes en esa porción del dataset.
   - [Imagen de la Distribución por Tipo de Energía] (Inserta la imagen o un enlace a ella aquí en tu wiki)
 - **Tendencia de Inversiones en Energía Renovable por Año**: Gráfico de líneas mostrando la suma total de `investments_(usd)` a lo largo de los años (`year`) en `df`. Útil para identificar patrones de inversión.
-![Distribución Tipo](https://github.com/bernabe-ortega-tenezaca/databases)
+![Distribución Tipo](https://github.com/bernabe-ortega-tenezaca/databases/blob/main/tendencias.png?raw=true)
 - **Producción Total de Energía Renovable por País**: Gráfico de barras mostrando la `production_(gwh)` total por `country` en `df`. Ayuda a identificar los países líderes en producción dentro de ese subconjunto de datos.
  ![Tendencias](https://github.com/bernabe-ortega-tenezaca/databases/blob/main/tendencias.png?raw=true)
 ### 4.4. Desarrollo del Modelo de Machine Learning (Predicción de Producción Solar en Brasil)
@@ -95,7 +95,7 @@ Nota: El EDA inicial se realizó sobre el DataFrame `df` (datos del SQL).
   - **Coeficiente de Determinación (R²)**: [Valor del R², ej: -0.611] (Reemplaza con tu valor)
   - **Análisis del R²**: Un R² negativo indica que el modelo tiene un rendimiento inferior a un modelo que simplemente predice la media de la variable objetivo. Esto sugiere que el modelo actual no captura adecuadamente la variabilidad de la producción solar en Brasil con las características y preprocesamiento utilizados.
 - **Importancia de Componentes PCA**: Visualización de la proporción de varianza explicada por cada componente principal para entender su contribución.
-  - [Imagen de la Importancia de Componentes PCA] (Inserta la imagen o un enlace a ella aquí en tu wiki)
+
 
 ### 4.5. Persistencia del Modelo
 El modelo entrenado (`GradientBoostingRegressor`), el objeto `StandardScaler` y el objeto `PCA` fueron guardados en archivos `.pkl` utilizando `joblib` en la carpeta `model/`.
