@@ -56,3 +56,21 @@ El modelo entrenado (`GradientBoostingRegressor`), el objeto `StandardScaler` y 
 Se desarrolló una aplicación web utilizando el microframework Flask para permitir la interacción con el modelo de predicción entrenado.
 
 **Propósito**: La aplicación proporciona una interfaz de usuario donde se pueden ingresar los valores de las características necesarias para predecir la producción de energía solar en Brasil.
+
+**Carga de Modelos**: Al iniciarse, la aplicación Flask carga los modelos serializados (`modelo_brasil_solar.pkl`, `modelo_brasil_scaler.pkl`, `modelo_brasil_pca.pkl`) desde el directorio `model/`.
+
+**Interfaz de Usuario**: Se utilizó la plantilla AdminLTE para construir la interfaz, ofreciendo un diseño responsivo y profesional. Se definieron plantillas HTML (`home.html`, `modelo.html`) para las diferentes vistas de la aplicación.
+
+**Endpoint de Predicción (/predict)**:
+- Esta ruta (preferiblemente accesible vía método POST) recibe los datos de las características ingresadas por el usuario en formato JSON.
+
+**Preprocesamiento en la App**: Antes de realizar la predicción, los datos de entrada son:
+- Convertidos a un array NumPy.
+- Transformados utilizando el scaler cargado (para estandarizarlos).
+- Transformados utilizando el objeto PCA cargado (para aplicar la reducción de dimensionalidad).
+
+**Predicción y Respuesta**: El modelo `GradientBoostingRegressor` cargado realiza la predicción sobre los datos preprocesados. La predicción resultante se devuelve al cliente en formato JSON.
+
+Se implementó un manejo básico de errores para informar al usuario en caso de problemas durante el proceso.
+
+**Ejecución**: La aplicación Flask se ejecuta localmente para pruebas y demostración.
