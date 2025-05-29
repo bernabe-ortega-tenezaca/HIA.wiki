@@ -1,5 +1,4 @@
-## 3. Descripción del Dataset Usado
-Detalles sobre los datos.
+## 3. Descripción del Dataset
 
 **Fuentes de Datos**:
 - **Archivo SQL (renewable_energy_dump.sql)**: Contiene datos históricos sobre energía renovable.
