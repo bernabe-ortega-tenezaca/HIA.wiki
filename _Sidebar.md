@@ -6,5 +6,5 @@
 
 * [Introducción](https://github.com/bernabe-ortega-tenezaca/HIA/wiki/Introducci%C3%B3n)
 * [Marco teórico](https://github.com/bernabe-ortega-tenezaca/HIA/wiki/Marco-Te%C3%B3rico)
-* [Forking the Repository](https://github.com/thenewboston-developers/thenewboston/wiki/Forking-the-Repository)
+* [Dataset](https://github.com/bernabe-ortega-tenezaca/HIA/wiki/Dataset)
 * [Setting up the Database](https://github.com/thenewboston-developers/thenewboston/wiki/Setting-Up-the-Database)
