@@ -1,6 +1,6 @@
 **Wiki**
 
-* [Home](https://github.com/thenewboston-developers/thenewboston/wiki)
+* [Inicio](https://github.com/bernabe-ortega-tenezaca/HIA/wiki)
 
 **Getting Started on Windows**
 
