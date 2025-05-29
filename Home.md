@@ -19,7 +19,7 @@
         </td>
         <td style="padding: 10px; text-align: center;">
             <a href="https://matplotlib.org/" target="_blank" rel="noreferrer">
-                <img src="https://img.icons8.com/color/48/000000/matplotlib.png" alt="Matplotlib" width="40" height="40"/>
+                <img src="https://miro.medium.com/v2/resize:fit:600/1*gw2NcnIYpiBlFy4le3pF5w.png" alt="Matplotlib" width="40" height="40"/>
             </a>
         </td>
         <td style="padding: 10px; text-align: center;">
