@@ -8,3 +8,4 @@
 * [Marco teórico](https://github.com/bernabe-ortega-tenezaca/HIA/wiki/Marco-Te%C3%B3rico)
 * [Dataset](https://github.com/bernabe-ortega-tenezaca/HIA/wiki/Dataset)
 * [Desarrollo](https://github.com/bernabe-ortega-tenezaca/HIA/wiki/Desarrollo)
+* [Conclusiones]https://github.com/bernabe-ortega-tenezaca/HIA/wiki/Conclusiones)
