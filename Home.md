@@ -2,10 +2,7 @@
 <div align="center">
 
 
-| Columna 1 | Columna 2 | Columna 3 | Columna 4 |
-|-----------|-----------|-----------|-----------|
-| ![logo](https://github.com/bernabe-ortega-tenezaca/databases/blob/main/energias.png?raw=true) | Contenido 2 | Contenido 3 | Contenido 4 |
-
+| ![logo](https://github.com/bernabe-ortega-tenezaca/databases/blob/main/energias.png?raw=true) | Gracias por la visita a este proyecto | Columna 3 | 
 
 
 <table style="border: none;">
