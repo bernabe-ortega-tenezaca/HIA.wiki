@@ -1,4 +1,4 @@
-<table style="margin: auto; border-collapse: collapse;">
+<table style="margin: 0; border-collapse: collapse;">
     <tr>
         <td style="padding: 10px; text-align: center;">
             <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer">
