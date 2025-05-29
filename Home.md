@@ -14,7 +14,7 @@
         </td>
         <td style="padding: 10px; text-align: center;">
             <a href="https://scikit-learn.org/stable/" target="_blank" rel="noreferrer">
-                <img src="https://img.icons8.com/color/48/000000/scikit-learn.png" alt="Scikit-learn" width="40" height="40"/>
+                <img src="https://scikit-learn.org/stable/_images/scikit-learn-logo-notext.png" alt="Scikit-learn" width="40" height="40"/>
             </a>
         </td>
         <td style="padding: 10px; text-align: center;">
