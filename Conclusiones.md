@@ -3,7 +3,7 @@ El proyecto logró establecer un flujo de trabajo completo, desde la adquisició
 
 Se realizó un análisis exploratorio inicial que reveló tendencias en tipos de energía, inversiones y producción por país sobre una parte de los datos.
 
-Se desarrolló un modelo de `GradientBoostingRegressor` para predecir la producción de energía solar en Brasil. Sin embargo, la evaluación del modelo arrojó un R² negativo ([Valor del R²]), lo que indica un rendimiento deficiente del modelo predictivo en su estado actual.
+Se desarrolló un modelo de `GradientBoostingRegressor` para predecir la producción de energía solar en Brasil. Sin embargo, la evaluación del modelo arrojó un R² negativo -0.6110385117180295, lo que indica un rendimiento deficiente del modelo predictivo en su estado actual.
 
 La aplicación Flask desarrollada permite una interacción práctica con el modelo, demostrando cómo se pueden consumir los artefactos de Machine Learning.
 
