@@ -1,3 +1,5 @@
+** Conclusiones **
+
 El proyecto logró establecer un flujo de trabajo completo, desde la adquisición y análisis de datos de energía renovable hasta el desarrollo y despliegue (local) de un modelo de Machine Learning a través de una aplicación web.
 
 Se realizó un análisis exploratorio inicial que reveló tendencias en tipos de energía, inversiones y producción por país sobre una parte de los datos.
