@@ -2,10 +2,10 @@
 
 * [Inicio](https://github.com/bernabe-ortega-tenezaca/HIA/wiki)
 
-**Análisis de Energía Renovable y Predicción de Producción Solar en Brasil**
+**Análisis de Energía Renovable y Predicción de Producción Solar**
 
 * [Introducción](https://github.com/bernabe-ortega-tenezaca/HIA/wiki/Introducci%C3%B3n)
 * [Marco teórico](https://github.com/bernabe-ortega-tenezaca/HIA/wiki/Marco-Te%C3%B3rico)
 * [Dataset](https://github.com/bernabe-ortega-tenezaca/HIA/wiki/Dataset)
 * [Desarrollo](https://github.com/bernabe-ortega-tenezaca/HIA/wiki/Desarrollo)
-* [Conclusiones]https://github.com/bernabe-ortega-tenezaca/HIA/wiki/Conclusiones)
+* [Conclusiones](https://github.com/bernabe-ortega-tenezaca/HIA/wiki/Conclusiones)
