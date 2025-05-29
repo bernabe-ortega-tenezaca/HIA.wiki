@@ -37,6 +37,11 @@
                 <img src="https://cdn.worldvectorlogo.com/logos/adminlte.svg" alt="AdminLTE" width="40" height="40"/>
             </a>
         </td>
+        <td style="padding: 10px; text-align: center;">
+            <a href="https://colab.research.google.com/" target="_blank" rel="noreferrer">
+                <img src="https://w7.pngwing.com/pngs/968/991/png-transparent-google-colab-logo-tech-companies.png" alt="GoogleColab" width="40" height="40"/>
+            </a>
+        </td>
     </tr>
 </table>
 </div>
