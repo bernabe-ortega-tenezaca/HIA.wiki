@@ -34,7 +34,7 @@
         </td>
         <td style="padding: 10px; text-align: center;">
             <a href="https://adminlte.io/" target="_blank" rel="noreferrer">
-                <img src="https://img.icons8.com/color/48/000000/adminlte.png" alt="AdminLTE" width="40" height="40"/>
+                <img src="https://cdn.worldvectorlogo.com/logos/adminlte.svg" alt="AdminLTE" width="40" height="40"/>
             </a>
         </td>
     </tr>
