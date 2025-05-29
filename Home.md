@@ -8,7 +8,7 @@ El presente proyecto constituye un análisis de datos de energías renovables cu
 
 **Motivación**: Comprender las tendencias en energías renovables, explorar la viabilidad de predecir la producción basándose en diversos factores y proporcionar una interfaz para interactuar con el modelo.
 
-**Repositorio de GitHub**: [Enlace a tu repositorio] (Reemplaza esto con el enlace real)
+**Repositorio de GitHub**: https://github.com/bernabe-ortega-tenezaca/HIA
 
 ## 2. Marco Teórico de las Tecnologías/Librerías Usadas
 Descripción de las herramientas clave y su propósito en el proyecto.
@@ -35,11 +35,11 @@ Detalles sobre los datos.
 - **Archivo SQL (renewable_energy_dump.sql)**: Contiene datos históricos sobre energía renovable.
 - **Archivo CSV (renewable_energy_part2.csv)**: Contiene datos complementarios sobre energía renovable.
 
-Ambos archivos obtenidos de [Enlace a la ubicación de los datos en tu repo, si es diferente al repo principal] (Reemplaza esto).
+Ambos archivos obtenidos de https://github.com/bernabe-ortega-tenezaca/databases.
 
 **Combinación**: Los datos de ambas fuentes se combinaron en un DataFrame único (`df_combined`).
 
-**Estructura**: El dataset combinado final (`df_combined`) contiene [Número total de filas antes de filtrar para Brasil] filas y 56 columnas. (Reemplaza esto con el número real)
+**Estructura**: El dataset combinado final (`df_combined`) contiene 2500 filas y 54 columnas.
 
 **Columnas Relevantes (ejemplos)**:
 - `country`, `year`, `energy_type`
@@ -50,7 +50,7 @@ Ambos archivos obtenidos de [Enlace a la ubicación de los datos en tu repo, si 
 
 **Dataset para el Modelo (`df_brasil_solar`)**: Para el modelo predictivo, se filtró `df_combined` para obtener únicamente los registros correspondientes a `country == 'Brazil'` y `energy_type == 'Solar'`.
 
-## 4. Descripción de los Pasos Realizados en el Proyecto
+## 4. Desarrollo
 
 ### 4.1. Adquisición y Carga de Datos
 - Descarga de los archivos `renewable_energy_dump.sql` y `renewable_energy_part2.csv` desde GitHub.
@@ -75,10 +75,9 @@ Nota: El EDA inicial se realizó sobre el DataFrame `df` (datos del SQL).
 - **Distribución por Tipo de Energía**: Gráfico de barras mostrando la frecuencia de los diferentes tipos de energía (`energy_type`) en `df`. Permite ver qué tipos de energía son más comunes en esa porción del dataset.
   - [Imagen de la Distribución por Tipo de Energía] (Inserta la imagen o un enlace a ella aquí en tu wiki)
 - **Tendencia de Inversiones en Energía Renovable por Año**: Gráfico de líneas mostrando la suma total de `investments_(usd)` a lo largo de los años (`year`) en `df`. Útil para identificar patrones de inversión.
-  - [Imagen de la Tendencia de Inversiones] (Inserta la imagen o un enlace a ella aquí en tu wiki)
+![Distribución Tipo](https://github.com/bernabe-ortega-tenezaca/databases)
 - **Producción Total de Energía Renovable por País**: Gráfico de barras mostrando la `production_(gwh)` total por `country` en `df`. Ayuda a identificar los países líderes en producción dentro de ese subconjunto de datos.
-  - [Imagen de la Producción por País] (Inserta la imagen o un enlace a ella aquí en tu wiki)
-
+ ![Tendencias](https://github.com/bernabe-ortega-tenezaca/databases/blob/main/tendencias.png?raw=true)
 ### 4.4. Desarrollo del Modelo de Machine Learning (Predicción de Producción Solar en Brasil)
 **Preparación de Características**:
 - Estandarización de las características (`X_scaled`) usando `StandardScaler`.
