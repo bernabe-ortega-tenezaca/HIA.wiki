@@ -39,8 +39,8 @@ Nota: El EDA inicial se realizó sobre el DataFrame `df` (datos del SQL).
 **Evaluación del Modelo**:
 - Predicciones (`y_pred`) realizadas sobre el conjunto de prueba (`X_test`).
 - Cálculo de métricas:
-    - **Error Cuadrático Medio (MSE)**: [Valor del MSE, ej: 454538886.85] (Reemplaza con tu valor)
-    - **Coeficiente de Determinación (R²)**: [Valor del R², ej: -0.611] (Reemplaza con tu valor)
+    - **Error Cuadrático Medio (MSE)**: 454538886.85041386
+    - **Coeficiente de Determinación (R²)**: -0.6110385117180295
     - **Análisis del R²**: Un R² negativo indica que el modelo tiene un rendimiento inferior a un modelo que simplemente predice la media de la variable objetivo. Esto sugiere que el modelo actual no captura adecuadamente la variabilidad de la producción solar en Brasil con las características y preprocesamiento utilizados.
 - **Importancia de Componentes PCA**: Visualización de la proporción de varianza explicada por cada componente principal para entender su contribución.
 
